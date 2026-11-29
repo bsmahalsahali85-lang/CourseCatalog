@@ -1,0 +1,16 @@
+:root { font: 16px/1.55 system-ui, sans-serif; color: #222640; background: #f5f5fa; }
+body { margin: 0; }
+header { background: #2b2555; }
+nav, main { max-width: 68rem; margin: auto; padding: 1rem; }
+nav a { color: white; font-weight: 650; text-decoration: none; }
+main { padding-top: 2rem; }
+a { color: #433289; }
+h1, h2, p { margin: 0 0 .75rem; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.2rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+.panel { background: white; border: 1px solid #d8d5e5; padding: 1.25rem; border-radius: .7rem; }
+main > .panel { max-width: 42rem; margin-top: 1rem; }
+.code { color: #514679; font-size: .9rem; font-weight: 700; }
+dt { font-weight: 700; }
+dd { margin: 0; }
