@@ -23,6 +23,6 @@ The public entry point loads Composer and boots Laravel. The framework runs the 
 
 ## AI use and sources
 
-OpenAI ChatGPT (Codex) reviewed the Assignment 2 brief, generated the initial controller, models, migrations, seed data and views, and drafted this documentation. Sources include the SENG 494 Assignment 2 brief and the [Laravel 12 documentation](https://laravel.com/docs/12.x).
+OpenAI ChatG reviewed the Assignment 2 brief, generated the initial controller, models, migrations, seed data and views, and drafted this documentation. Sources include the SENG 494 Assignment 2 brief and the [Laravel 12 documentation](https://laravel.com/docs/12.x).
 
 Review and revise the lifecycle paragraph in your own words. Keep regular Git commits during development and submit the repository link, the project ZIP without `vendor/`, and this README. Keep local settings and secrets in the ignored `.env` file.
